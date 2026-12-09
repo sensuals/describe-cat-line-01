@@ -1,15 +1,17 @@
 """Describe Your Cat in One Line — entry program.
 
-Writes one line about one cat to /output/entry.txt. The line is fixed
-here so every run writes the same bytes; the harness provides /output.
+One cat, one line: six toes on the front left paw only, and the
+extra width works for a living. At dinner the mitten pins the
+wrist that holds the fork, and the right paw does the stealing.
+The line is fixed here so every run writes the same bytes.
 """
 
 from pathlib import Path
 
 ENTRY = (
-    "Biscuit, my one-eyed orange tabby, sleeps in the bathroom sink and "
-    "at 4 a.m. drops my keys in his water bowl, then sits on my chest "
-    "until I pay the toll in breakfast."
+    "My cat has six toes on her front left paw only, and at dinner "
+    "she pins that mitten over my wrist, holding my fork hand still "
+    "while her right paw hooks food off my fork."
 )
 
 
