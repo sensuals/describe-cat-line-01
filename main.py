@@ -7,9 +7,9 @@ here so every run writes the same bytes; the harness provides /output.
 from pathlib import Path
 
 ENTRY = (
-    "My cat Biscuit, a one-eyed orange tabby, sleeps in the bathroom sink "
-    "and at 4 a.m. carries my keys to his water bowl, then sits on my "
-    "chest until I pay the toll in breakfast."
+    "Biscuit, my one-eyed orange tabby, sleeps in the bathroom sink and "
+    "at 4 a.m. drops my keys in his water bowl, then sits on my chest "
+    "until I pay the toll in breakfast."
 )
 
 
